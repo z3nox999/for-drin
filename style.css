@@ -1,0 +1,51 @@
+.text1 {
+    color: red; 
+    font-size: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content /* or a specific width */;
+
+}
+.text2 {
+    color: purple; 
+}
+.center-container {
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      /* vertical center */
+  height: 100vh;            /* full viewport height */
+}
+.center-text {
+  color : black;
+  font-size: 100px;
+}
+.image-background {
+  position: relative;
+  display: inline-block;
+}
+
+.image-background img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgb(5, 5, 5);
+  font-size: 2em;
+  pointer-events: auto;
+  cursor: pointer;
+  background: rgba(49, 193, 212, 0.3); /* semi-transparent green */
+  padding: 0.5em 1.5em;
+  border-radius: 2em; /* makes the background oval */
+  box-shadow: 0 2px 8px rgba(2, 2, 2, 0.2); /* optional: adds a soft shadow */
+}
+
+.overlay-text:hover {
+  background: rgba(27, 22, 51, 0.5); /* slightly less transparent on hover */
+  color: black;
